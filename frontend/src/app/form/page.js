@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Turnstile from "../../components/Turnstile";
 
 export default function ContactFormPage() {
   const [department, setDepartment] = useState("");
@@ -13,11 +14,18 @@ export default function ContactFormPage() {
   const [submitted, setSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState("");
+  const [captchaToken, setCaptchaToken] = useState("");
+  const [captchaResetKey, setCaptchaResetKey] = useState(0);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
 
     if (isSubmitting) return;
+
+    if (!captchaToken) {
+      setSubmitError("Please complete the CAPTCHA verification.");
+      return;
+    }
 
     setIsSubmitting(true);
     setSubmitError("");
@@ -37,6 +45,7 @@ export default function ContactFormPage() {
             email: email.trim(),
             phone: phone.trim(),
             company: company.trim(),
+            captchaToken,
             source: "contact-page",
           }),
         }
@@ -62,6 +71,9 @@ export default function ContactFormPage() {
       setSubmitted(true);
     } catch (error) {
       console.error("Contact form submission failed:", error);
+
+      setCaptchaToken("");
+      setCaptchaResetKey((key) => key + 1);
 
       setSubmitError(
         error.message ||
@@ -232,10 +244,17 @@ export default function ContactFormPage() {
                   </p>
                 )}
 
+                <Turnstile
+                  onVerify={setCaptchaToken}
+                  onExpire={() => setCaptchaToken("")}
+                  onError={setSubmitError}
+                  resetKey={captchaResetKey}
+                />
+
                 <button
                   type="submit"
                   className="btn primary form-submit"
-                  disabled={isSubmitting}
+                  disabled={isSubmitting || !captchaToken}
                 >
                   {isSubmitting ? "Sending..." : "Submit →"}
                 </button>

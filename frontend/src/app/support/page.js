@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import Turnstile from "../../components/Turnstile";
 import "./page.css";
 
 const SUPPORT_PILLARS = [
@@ -118,6 +119,8 @@ export default function SupportPage() {
   const [submitted, setSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState("");
+  const [captchaToken, setCaptchaToken] = useState("");
+  const [captchaResetKey, setCaptchaResetKey] = useState(0);
 
   const quoteRequested = interests.includes("quote");
 
@@ -135,6 +138,11 @@ export default function SupportPage() {
     setSubmitError("");
 
     if (isSubmitting) return;
+
+    if (!captchaToken) {
+      setSubmitError("Please complete the CAPTCHA verification.");
+      return;
+    }
 
     if (
       !firstName.trim() ||
@@ -174,6 +182,7 @@ export default function SupportPage() {
       interests,
       message: message.trim(),
       source: "support-page",
+      captchaToken,
     };
 
     setIsSubmitting(true);
@@ -207,6 +216,9 @@ export default function SupportPage() {
       setSubmitted(true);
     } catch (error) {
       console.error("Support form submission failed:", error);
+
+      setCaptchaToken("");
+      setCaptchaResetKey((key) => key + 1);
 
       setSubmitError(
         error.message ||
@@ -731,18 +743,12 @@ export default function SupportPage() {
                   </div>
 
                   <div className="form-captcha">
-                    <span className="captcha-box">
-                      <input
-                        type="checkbox"
-                        id="sup-captcha"
-                        required
-                      />
-                      <label htmlFor="sup-captcha">
-                        I&apos;m not a robot
-                      </label>
-                    </span>
-
-                    <span className="captcha-badge">reCAPTCHA</span>
+                    <Turnstile
+                      onVerify={setCaptchaToken}
+                      onExpire={() => setCaptchaToken("")}
+                      onError={setSubmitError}
+                      resetKey={captchaResetKey}
+                    />
                   </div>
 
                   {submitError && (
@@ -758,7 +764,7 @@ export default function SupportPage() {
                   <button
                     type="submit"
                     className="btn primary form-submit"
-                    disabled={isSubmitting}
+                    disabled={isSubmitting || !captchaToken}
                     aria-busy={isSubmitting}
                   >
                     {isSubmitting ? "Sending..." : "Send message →"}
