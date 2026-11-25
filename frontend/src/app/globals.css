@@ -5315,3 +5315,69 @@ button:focus-visible {
   visibility: hidden;
 }
 
+/* GLOBAL PRODUCT BACK-LINK FONT SIZE */
+
+.ftbl12-model-navigation a,
+.tc400-model-navigation a,
+.tc130-model-navigation a,
+.ftbl12-model-navigation a.ftbl12-back-models,
+.tc400-model-navigation a.tc400-back-models,
+.tc130-model-navigation a.tc130-back-models {
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1px !important;
+  line-height: 1.6 !important;
+}
+/* =========================================
+   GLOBAL WEBSITE TYPOGRAPHY SIZE
+========================================= */
+
+html {
+  font-size: 18px;
+}
+
+/* General paragraph readability */
+body p {
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+/* General section labels */
+body span {
+  line-height: 1.6;
+}
+
+/* Navigation */
+nav a {
+  font-size: 16px;
+}
+
+/* Buttons */
+button,
+.btn,
+[class*="btn"] {
+  font-size: 15px;
+}
+
+/* Product specification and comparison tables */
+table td,
+table th {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Back navigation links */
+[class*="model-navigation"] a {
+  font-size: 17px !important;
+}
+
+/* Mobile readability */
+@media (max-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+
+  body p {
+    line-height: 1.75;
+  }
+}
