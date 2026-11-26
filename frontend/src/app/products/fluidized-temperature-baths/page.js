@@ -11,7 +11,7 @@ export default function FluidizedTemperatureBaths() {
    const [videoPlaying, setVideoPlaying] = useState(false);
 
   return (
-    <>
+    <main className="ftb-family-page">
      {/* =====================================================
     FLUIDIZED TEMPERATURE BATH — PRODUCT HERO
 ===================================================== */}
@@ -2386,6 +2386,6 @@ export default function FluidizedTemperatureBaths() {
 </section>
 
 
-</>
+    </main>
   );
 }

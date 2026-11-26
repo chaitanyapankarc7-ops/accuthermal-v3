@@ -98,11 +98,11 @@
 .ftbl12-product-intro h1 {
     margin: 0;
 
-    font-size: clamp(70px, 8vw, 110px);
+    font-size: clamp(54px, 6vw, 82px);
 
-    line-height: .85;
+    line-height: .98;
 
-    letter-spacing: -6px;
+    letter-spacing: -.05em;
 
     font-weight: 800;
 }
@@ -861,7 +861,8 @@
     }
 
     .ftbl12-product-intro h1 {
-        font-size: 65px;
+        font-size: clamp(44px, 12vw, 58px);
+        letter-spacing: -.045em;
 
         letter-spacing: -4px;
     }
@@ -1295,9 +1296,9 @@
 /* Product title */
 
 .ftbl12-product-intro h1 {
-    font-size: clamp(58px, 6vw, 82px);
-    line-height: .86;
-    letter-spacing: -4px;
+    font-size: clamp(50px, 5.5vw, 80px);
+    line-height: .98;
+    letter-spacing: -.045em;
 }
 
 .ftbl12-product-subtitle {

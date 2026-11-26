@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import Customers from "../components/Customers";
+import "./home-readability.css";
 
 const heroImages = [
   {
@@ -114,7 +115,7 @@ export default function Home() {
   };
 
   return (
-    <>
+    <main className="home-page">
       <div className="progress" style={{ width: progressWidth }}></div>
 
       <header className="hero">
@@ -463,6 +464,6 @@ export default function Home() {
       </section>
 
       
-    </>
+    </main>
   );
 }

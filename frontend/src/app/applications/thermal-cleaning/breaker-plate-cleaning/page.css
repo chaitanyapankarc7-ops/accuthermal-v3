@@ -25,9 +25,9 @@
 .breaker-hero-copy h1 {
   max-width: 820px;
   margin: 0 0 20px;
-  font-size: clamp(40px, 5vw, 72px);
-  line-height: .98;
-  letter-spacing: -.055em;
+  font-size: clamp(40px, 4.8vw, 66px);
+  line-height: 1.02;
+  letter-spacing: -.045em;
 }
 
 .breaker-hero-subtitle {

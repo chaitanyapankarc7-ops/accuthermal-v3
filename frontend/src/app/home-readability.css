@@ -1,0 +1,113 @@
+/* Homepage typography: scoped to this route so shared page styles stay local. */
+.home-page {
+  --home-body-size: 17px;
+  --home-support-size: 15px;
+}
+
+.home-page p,
+.home-page li {
+  font-size: var(--home-body-size);
+  line-height: 1.65;
+}
+
+.home-page .hero p,
+.home-page .section-top p,
+.home-page .system-copy p,
+.home-page .industry p,
+.home-page .customers-head p {
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.home-page .eyebrow,
+.home-page .system-copy .num,
+.home-page .system-copy .specs small,
+.home-page .industry small,
+.home-page .customer-group-label {
+  font-size: var(--home-support-size);
+  line-height: 1.45;
+}
+
+.home-page .system-copy .specs b {
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.home-page .industry-link,
+.home-page .btn,
+.home-page button {
+  font-size: 15px;
+}
+
+.home-page .resource > b {
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+.home-page .resource > span {
+  font-size: 22px;
+}
+
+.home-page .customer-group-label {
+  letter-spacing: 0.08em;
+}
+
+.home-page .customers-nav button {
+  font-size: 14px;
+}
+
+/* The shared shell appears on the homepage too; scope its text by route. */
+body:has(.home-page) nav .links a,
+body:has(.home-page) nav .nav-dropdown-trigger {
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+body:has(.home-page) nav .nav-dropdown-menu a {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+body:has(.home-page) nav .nav-cta {
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+body:has(.home-page) footer p,
+body:has(.home-page) footer li,
+body:has(.home-page) footer a {
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+body:has(.home-page) footer .legal,
+body:has(.home-page) footer .footer-location {
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+@media (max-width: 900px) {
+  body:has(.home-page) nav .links a,
+  body:has(.home-page) nav .nav-dropdown-trigger,
+  body:has(.home-page) nav .nav-cta {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .home-page {
+    --home-body-size: 17px;
+    --home-support-size: 14px;
+  }
+
+  .home-page .system-copy .specs b,
+  .home-page .resource > b {
+    font-size: 16px;
+  }
+
+  body:has(.home-page) footer p,
+  body:has(.home-page) footer li,
+  body:has(.home-page) footer a {
+    font-size: 14px;
+  }
+}

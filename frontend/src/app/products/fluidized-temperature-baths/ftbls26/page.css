@@ -60,10 +60,10 @@
 .ftbl26-product-intro h1 {
   margin: 0;
   color: #071827;
-  font-size: clamp(70px, 7vw, 120px);
-  line-height: 0.88;
+  font-size: clamp(54px, 6vw, 84px);
+  line-height: 0.98;
   font-weight: 800;
-  letter-spacing: -6px;
+  letter-spacing: -0.05em;
 }
 
 .ftbl26-product-subtitle {
@@ -745,8 +745,8 @@
   }
 
   .ftbl26-product-intro h1 {
-    font-size: 64px;
-    letter-spacing: -4px;
+    font-size: clamp(44px, 12vw, 58px);
+    letter-spacing: -0.045em;
   }
 
   .ftbl26-product-subtitle {

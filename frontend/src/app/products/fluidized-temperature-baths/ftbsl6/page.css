@@ -51,9 +51,9 @@
 
 .ftbsl6-hero h1 {
   margin: 18px 0;
-  font-size: clamp(70px, 8vw, 110px);
-  line-height: .82;
-  letter-spacing: -5px;
+  font-size: clamp(54px, 6vw, 82px);
+  line-height: .98;
+  letter-spacing: -.05em;
   font-weight: 800;
 }
 
@@ -327,8 +327,8 @@
 
 .ftbsl6-cta h2 {
   margin: 20px 0 35px;
-  font-size: clamp(40px, 6vw, 70px);
-  line-height: .9;
+  font-size: clamp(38px, 5vw, 60px);
+  line-height: 1.02;
 }
 
 .ftbsl6-cta a {

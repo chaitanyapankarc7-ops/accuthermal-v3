@@ -1,5 +1,6 @@
 import "./globals.css";
 import "./site-responsive.css";
+import "./products/product-typography.css";
 import "../components/ProductAssistant.css";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";

@@ -56,9 +56,9 @@
 
 .hepa-hero-content h1 {
     margin: 0;
-    font-size: clamp(60px, 6vw, 84px);
-    line-height: .88;
-    letter-spacing: -4px;
+    font-size: clamp(50px, 5.5vw, 76px);
+    line-height: 1;
+    letter-spacing: -.045em;
     font-weight: 800;
 }
 
@@ -312,9 +312,9 @@
 
 .hepa-overview-heading h2 {
     margin: 25px 0 0;
-    font-size: clamp(50px, 5vw, 70px);
-    line-height: .9;
-    letter-spacing: -3px;
+    font-size: clamp(38px, 4.2vw, 62px);
+    line-height: 1.02;
+    letter-spacing: -.04em;
 }
 
 .hepa-overview-content {
@@ -371,9 +371,9 @@
 .hepa-systems-header h2,
 .hepa-applications-header h2 {
     margin: 25px 0 0;
-    font-size: clamp(48px, 5vw, 68px);
-    line-height: .9;
-    letter-spacing: -3px;
+    font-size: clamp(38px, 4.1vw, 60px);
+    line-height: 1.02;
+    letter-spacing: -.04em;
 }
 
 .hepa-systems-header h2 span,
@@ -559,9 +559,9 @@
 
 .hepa-process-header h2 {
     margin: 25px 0;
-    font-size: clamp(50px, 5vw, 70px);
-    line-height: .9;
-    letter-spacing: -3px;
+    font-size: clamp(38px, 4.2vw, 62px);
+    line-height: 1.02;
+    letter-spacing: -.04em;
 }
 
 .hepa-process-header h2 span {
@@ -652,9 +652,9 @@
 
 .hepa-downloads-intro h2 {
     margin: 25px 0;
-    font-size: clamp(48px, 5vw, 68px);
-    line-height: .9;
-    letter-spacing: -3px;
+    font-size: clamp(38px, 4.1vw, 60px);
+    line-height: 1.02;
+    letter-spacing: -.04em;
 }
 
 .hepa-downloads-intro h2 span {
@@ -768,8 +768,8 @@
     }
 
     .hepa-hero-content h1 {
-        font-size: clamp(48px, 13vw, 65px);
-        letter-spacing: -3px;
+        font-size: clamp(44px, 12vw, 62px);
+        letter-spacing: -.045em;
     }
 
     .hepa-hero-content p {
@@ -844,7 +844,7 @@
     .hepa-applications-header h2,
     .hepa-process-header h2,
     .hepa-downloads-intro h2 {
-        font-size: clamp(26px, 10vw, 55px);
+        font-size: clamp(34px, 8vw, 46px);
     }
 
     .hepa-overview-content {
@@ -1444,12 +1444,11 @@
 
   margin: 0 0 30px;
 
-  font-size:
-    clamp(48px, 5vw, 76px);
+  font-size: clamp(40px, 4.6vw, 66px);
 
-  line-height: 0.9;
+  line-height: 1.02;
 
-  letter-spacing: -4px;
+  letter-spacing: -0.04em;
 
   font-weight: 800;
 
@@ -1691,9 +1690,9 @@
 
   .hepa-control-content h2 {
 
-    font-size: 45px;
+    font-size: clamp(34px, 9vw, 44px);
 
-    letter-spacing: -2.5px;
+    letter-spacing: -0.04em;
 
   }
 
@@ -2542,9 +2541,9 @@
 .hepa-comparison-header h2 {
   margin: 0;
 
-  font-size: clamp(48px, 5vw, 76px);
-  line-height: 0.88;
-  letter-spacing: -0.055em;
+  font-size: clamp(40px, 4.6vw, 66px);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
   font-weight: 800;
 
   color: #061a29;
@@ -2800,7 +2799,7 @@
   }
 
   .hepa-comparison-header h2 {
-    font-size: 48px;
+    font-size: clamp(34px, 9vw, 44px);
   }
 
   .hepa-comparison-table-wrapper {
@@ -3086,11 +3085,11 @@
 .hepa-resources-intro h2 {
   margin: 0;
 
-  font-size: clamp(52px, 5vw, 78px);
+  font-size: clamp(40px, 4.6vw, 66px);
 
-  line-height: 0.87;
+  line-height: 1.02;
 
-  letter-spacing: -0.055em;
+  letter-spacing: -0.04em;
 
   font-weight: 800;
 
@@ -3279,7 +3278,7 @@
   }
 
   .hepa-resources-intro h2 {
-    font-size: 50px;
+    font-size: clamp(34px, 9vw, 44px);
   }
 
   .hepa-resource-item {

@@ -1,0 +1,109 @@
+/* Readability layer shared only by product routes. Display headings keep the
+   sizing defined by each product design; supporting copy uses a consistent scale. */
+:is(
+  .ftb-family-page,
+  .ftbl12-product-page,
+  .ftbl12w-page,
+  .ftbl2626-page,
+  .ftbl27-page,
+  .ftbl47-page,
+  .ftbsl15-page,
+  .ftbsl25-page,
+  .ftbsl6-page,
+  .hepa-page,
+  .ecu1-product-page,
+  .thermcal-page,
+  .tc130-page,
+  .tc400-page,
+  .resource-page
+) {
+  --product-body-size: 18px;
+  --product-detail-size: 16px;
+}
+
+:is(
+  .ftb-family-page,
+  .ftbl12-product-page,
+  .ftbl12w-page,
+  .ftbl2626-page,
+  .ftbl27-page,
+  .ftbl47-page,
+  .ftbsl15-page,
+  .ftbsl25-page,
+  .ftbsl6-page,
+  .hepa-page,
+  .ecu1-product-page,
+  .thermcal-page,
+  .tc130-page,
+  .tc400-page,
+  .resource-page
+) p {
+  font-size: var(--product-body-size) !important;
+  line-height: 1.65;
+}
+
+:is(
+  .ftb-family-page,
+  .ftbl12-product-page,
+  .ftbl12w-page,
+  .ftbl2626-page,
+  .ftbl27-page,
+  .ftbl47-page,
+  .ftbsl15-page,
+  .ftbsl25-page,
+  .ftbsl6-page,
+  .hepa-page,
+  .ecu1-product-page,
+  .thermcal-page,
+  .tc130-page,
+  .tc400-page,
+  .resource-page
+) :is(li, td, th, a, button, label, small, span, .mono, [class*="label"], [class*="kicker"], [class*="breadcrumb"], [class*="badge"], [class*="tag"], [class*="caption"], [class*="eyebrow"], [class*="meta"], [class*="note"], [class*="back"], [class*="cta"], [class*="spec"], [class*="stat"], [class*="feature"], [class*="micro"], [class*="overline"]):not(h1, h2, h3, h4, h5, h6) {
+  font-size: var(--product-detail-size) !important;
+  line-height: 1.5;
+}
+
+/* Keep inline decorative marks from inheriting text sizing from nearby labels. */
+:is(
+  .ftb-family-page,
+  .ftbl12-product-page,
+  .ftbl12w-page,
+  .ftbl2626-page,
+  .ftbl27-page,
+  .ftbl47-page,
+  .ftbsl15-page,
+  .ftbsl25-page,
+  .ftbsl6-page,
+  .hepa-page,
+  .ecu1-product-page,
+  .thermcal-page,
+  .tc130-page,
+  .tc400-page,
+  .resource-page
+) :is(h1, h2, h3, h4, h5, h6) span {
+  font-size: inherit !important;
+  line-height: inherit;
+}
+
+@media (max-width: 600px) {
+  :is(
+    .ftb-family-page,
+    .ftbl12-product-page,
+    .ftbl12w-page,
+    .ftbl2626-page,
+    .ftbl27-page,
+    .ftbl47-page,
+    .ftbsl15-page,
+    .ftbsl25-page,
+    .ftbsl6-page,
+    .hepa-page,
+    .ecu1-product-page,
+    .thermcal-page,
+    .tc130-page,
+    .tc400-page,
+    .resource-page
+  ) {
+    --product-body-size: 17px;
+    --product-detail-size: 16px;
+  }
+}

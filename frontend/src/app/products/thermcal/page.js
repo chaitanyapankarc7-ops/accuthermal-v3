@@ -154,12 +154,14 @@ export default function ThermCalPage() {
 
             <div>
 
-              <h2>
-                CALIBRATION
-                <br />
-                <span>WITHOUT</span>
-                <br />
-                COMPROMISE.
+              <h2 className="thermcal-intro-heading">
+                <span className="thermcal-intro-heading-main">CALIBRATION</span>
+                <span className="thermcal-intro-heading-accent">
+                  <span className="thermcal-intro-heading-rule" aria-hidden="true" />
+                  <span className="thermcal-intro-heading-accent-word">WITHOUT</span>
+                  <span className="thermcal-intro-heading-rule" aria-hidden="true" />
+                </span>
+                <span className="thermcal-intro-heading-main">COMPROMISE.</span>
               </h2>
 
             </div>

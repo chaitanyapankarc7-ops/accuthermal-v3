@@ -53,9 +53,9 @@
 
 .ftbsl15-product-intro h1 {
   margin: 0 0 16px;
-  font-size: clamp(58px, 7vw, 104px);
-  line-height: 0.9;
-  letter-spacing: -0.07em;
+  font-size: clamp(52px, 6vw, 82px);
+  line-height: 0.98;
+  letter-spacing: -0.05em;
   font-weight: 800;
 }
 
@@ -515,7 +515,7 @@
   }
 
   .ftbsl15-product-intro h1 {
-    font-size: clamp(48px, 15vw, 76px);
+    font-size: clamp(44px, 12vw, 60px);
   }
 
   .ftbsl15-product-visual,
